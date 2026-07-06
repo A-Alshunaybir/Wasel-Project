@@ -27,10 +27,10 @@ As the **AI Lead**, Alanoud Alshunaybir oversaw the end-to-end development of th
 ## Project Repositories
 
 * **Frontend Repository:**
-  https://github.com/A-Alannoud/wasel-app
+  https://github.com/A-Alshunaybir/wasel-app
 
 * **Backend & AI Repository:**
-  https://github.com/A-Alannoud/wasel-ai-engine
+  https://github.com/A-Alshunaybir/wasel-ai-engine
 
 ## Team
 
